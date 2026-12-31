@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="twilight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2740"/>
+      <stop offset="52%" stop-color="#3c4c70"/>
+      <stop offset="85%" stop-color="#9e645e"/>
+      <stop offset="100%" stop-color="#d4936e"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#twilight)"/>
+  <!-- Tokyo Tower silhouette -->
+  <g transform="translate(880,175)" fill="#202a42" opacity="0.88">
+    <polygon points="0,330 42,0 50,0 92,330 70,330 46,110 22,330"/>
+    <rect x="25" y="185" width="42" height="14"/>
+    <rect x="34" y="105" width="24" height="10"/>
+    <line x1="46" y1="0" x2="46" y2="-45" stroke="#c85a3a" stroke-width="4"/>
+    <circle cx="46" cy="-45" r="5" fill="#ff9f7f"/>
+  </g>
+  <!-- Moon -->
+  <circle cx="290" cy="145" r="46" fill="#f7e9ce" opacity="0.92"/>
+  <!-- Alley buildings left & right -->
+  <rect x="0" y="140" width="380" height="560" fill="#171f30"/>
+  <rect x="40" y="230" width="120" height="140" fill="#222d44"/>
+  <rect x="195" y="290" width="145" height="230" fill="#222d44"/>
+  <rect x="820" y="240" width="380" height="460" fill="#141c2b"/>
+  <rect x="640" y="340" width="200" height="360" fill="#1b2438"/>
+  <!-- Warm cafe windows -->
+  <rect x="195" y="455" width="145" height="115" rx="6" fill="#f2a950" opacity="0.82"/>
+  <rect x="665" y="465" width="140" height="105" rx="6" fill="#e88a55" opacity="0.78"/>
+  <rect x="60" y="275" width="42" height="55" rx="3" fill="#ffd98a" opacity="0.6"/>
+  <rect x="115" y="275" width="42" height="55" rx="3" fill="#ffd98a" opacity="0.35"/>
+  <!-- Paper lanterns strung across alley -->
+  <path d="M360 280 Q520 355 680 300" fill="none" stroke="#111622" stroke-width="2.5"/>
+  <circle cx="425" cy="316" r="55" fill="url(#glow1)"/>
+  <circle cx="520" cy="336" r="55" fill="url(#glow1)"/>
+  <circle cx="615" cy="322" r="55" fill="url(#glow1)"/>
+  <ellipse cx="425" cy="326" rx="14" ry="20" fill="#e86f4c"/>
+  <ellipse cx="520" cy="346" rx="15" ry="22" fill="#f7c873"/>
+  <ellipse cx="615" cy="332" rx="14" ry="20" fill="#e86f4c"/>
+  <!-- Wet street reflection -->
+  <rect x="380" y="570" width="440" height="130" fill="#111623"/>
+  <ellipse cx="520" cy="625" rx="120" ry="18" fill="#f2a950" opacity="0.22"/>
+  <ellipse cx="430" cy="660" rx="80" ry="12" fill="#e86f4c" opacity="0.2"/>
+</svg>

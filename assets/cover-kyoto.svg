@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c4a52"/>
+      <stop offset="45%" stop-color="#b4654a"/>
+      <stop offset="78%" stop-color="#e39d66"/>
+      <stop offset="100%" stop-color="#f3c98b"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="62%" cy="54%" r="28%">
+      <stop offset="0%" stop-color="#fff3d1" stop-opacity="0.98"/>
+      <stop offset="40%" stop-color="#f7c87e" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e39d66" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5d59"/>
+      <stop offset="100%" stop-color="#2b3d3c"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#243a3e"/>
+      <stop offset="100%" stop-color="#17282b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#sky)"/>
+  <circle cx="745" cy="365" r="260" fill="url(#sun)"/>
+  <circle cx="745" cy="365" r="78" fill="#fff2cf" opacity="0.92"/>
+  <!-- Soft clouds -->
+  <path d="M110 210 Q210 175 320 205 Q410 185 490 215 Q380 232 230 228 Z" fill="#f7d5aa" opacity="0.22"/>
+  <path d="M840 165 Q935 138 1030 168 Q1110 155 1170 178 Q1060 192 920 186 Z" fill="#f7d5aa" opacity="0.2"/>
+  <!-- Distant mountains -->
+  <path d="M0 440 Q180 340 360 390 Q540 310 740 385 Q960 295 1200 375 L1200 700 L0 700 Z" fill="url(#hill1)" opacity="0.65"/>
+  <path d="M0 495 Q240 415 480 465 Q760 400 1000 455 Q1110 430 1200 460 L1200 700 L0 700 Z" fill="url(#hill2)"/>
+  <!-- Yasaka Pagoda silhouette -->
+  <g transform="translate(765,180)" fill="#18272a">
+    <rect x="69" y="-12" width="4" height="58"/>
+    <path d="M48 48 Q71 38 94 48 L108 56 L34 56 Z"/>
+    <rect x="52" y="56" width="38" height="24"/>
+    <path d="M38 82 Q71 70 104 82 L120 92 L22 92 Z"/>
+    <rect x="46" y="92" width="50" height="28"/>
+    <path d="M28 122 Q71 108 114 122 L134 134 L8 134 Z"/>
+    <rect x="40" y="134" width="62" height="32"/>
+    <path d="M18 168 Q71 152 124 168 L148 182 L-6 182 Z"/>
+    <rect x="34" y="182" width="74" height="36"/>
+    <path d="M8 220 Q71 200 134 220 L162 236 L-20 236 Z"/>
+    <rect x="26" y="236" width="90" height="104"/>
+  </g>
+  <!-- Foreground maple foliage -->
+  <circle cx="140" cy="520" r="145" fill="#9c3823" opacity="0.92"/>
+  <circle cx="265" cy="570" r="120" fill="#c85a3a" opacity="0.88"/>
+  <circle cx="65" cy="420" r="95" fill="#7d2c1c" opacity="0.9"/>
+  <circle cx="1090" cy="500" r="140" fill="#9c3823" opacity="0.9"/>
+  <circle cx="990" cy="590" r="115" fill="#c85a3a" opacity="0.86"/>
+  <circle cx="1165" cy="390" r="88" fill="#d47247" opacity="0.82"/>
+  <!-- Foreground traditional roofs -->
+  <path d="M0 570 L290 540 L480 610 L480 700 L0 700 Z" fill="#141e20"/>
+  <path d="M680 620 L930 560 L1200 580 L1200 700 L680 700 Z" fill="#141e20"/>
+  <!-- Warm lanterns along street -->
+  <g fill="#ffd07b">
+    <circle cx="490" cy="610" r="5"/>
+    <circle cx="545" cy="598" r="4"/>
+    <circle cx="600" cy="592" r="3.5"/>
+    <circle cx="655" cy="595" r="4"/>
+  </g>
+</svg>

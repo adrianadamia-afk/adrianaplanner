@@ -1,0 +1,183 @@
+/* ============================================================
+   Adriana Travel Planner — Design Tokens
+   Warm Editorial Travel Atelier Aesthetic
+   ============================================================ */
+
+:root {
+  /* Surfaces */
+  --bg-canvas: #faf7f2;
+  --bg-canvas-deep: #f2ece3;
+  --bg-surface: #ffffff;
+  --bg-surface-soft: #f6f2eb;
+  --bg-surface-hover: #f1ebe1;
+  --bg-sidebar: #fcfaf6;
+
+  /* Ink */
+  --ink-primary: #1f1d1a;
+  --ink-secondary: #585249;
+  --ink-muted: #8a8276;
+  --ink-inverse: #faf7f2;
+
+  /* Brand Accents */
+  --teal: #1a535c;
+  --teal-hover: #133f46;
+  --teal-soft: #e7f1f2;
+  --teal-border: #c5dde0;
+
+  --terracotta: #c85a3a;
+  --terracotta-hover: #ad4b2f;
+  --terracotta-soft: #fbeee9;
+  --terracotta-border: #ecc8bc;
+
+  /* Category Palette */
+  --cat-flights: #3d5a80;
+  --cat-flights-soft: #eaf0f6;
+  --cat-stays: #1a535c;
+  --cat-stays-soft: #e7f1f2;
+  --cat-dining: #c85a3a;
+  --cat-dining-soft: #fbeee9;
+  --cat-activities: #52734d;
+  --cat-activities-soft: #ebf2ea;
+  --cat-transit: #6d597a;
+  --cat-transit-soft: #f2edf5;
+  --cat-shopping: #b5822a;
+  --cat-shopping-soft: #faf3e4;
+
+  /* Status Palette */
+  --status-ok: #2e6f4e;
+  --status-ok-soft: #e6f2ec;
+  --status-warn: #b07419;
+  --status-warn-soft: #fbf3e1;
+  --status-danger: #b83d32;
+  --status-danger-soft: #faeae8;
+  --status-info: #3d5a80;
+  --status-info-soft: #eaf0f6;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(31, 29, 26, 0.08);
+  --border-default: rgba(31, 29, 26, 0.13);
+  --border-strong: rgba(31, 29, 26, 0.22);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Sizing */
+  --sidebar-width: 268px;
+  --topbar-height: 74px;
+  --bottom-nav-height: 68px;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(31, 29, 26, 0.04);
+  --shadow-sm: 0 3px 12px rgba(31, 29, 26, 0.05), 0 1px 3px rgba(31, 29, 26, 0.04);
+  --shadow-md: 0 12px 30px rgba(31, 29, 26, 0.08), 0 2px 6px rgba(31, 29, 26, 0.04);
+  --shadow-lg: 0 24px 60px rgba(31, 29, 26, 0.16), 0 4px 14px rgba(31, 29, 26, 0.06);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 140ms var(--ease-out);
+  --t-base: 220ms var(--ease-out);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, p {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+a {
+  color: var(--teal);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(31, 29, 26, 0.14);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(31, 29, 26, 0.25);
+}
+
+:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
